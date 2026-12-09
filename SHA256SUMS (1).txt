@@ -1,5 +1,0 @@
-0e5844295d4ea4fd8134cb3ef8f4defc67de6f91bd33c3dd23d118536e2f86a2  Valor-E_26_11-Exercito-Instalador-win-x64.exe
-605bc87c65058186fe294471850545016733c7c330a7e728b6c12dd7b31ae604  Valor-E_26_11-Exercito-Portatil-win-x64.zip
-01a0ad85660c28010c011f39b84d59bdeae11333928c9b26f402cb6feeb69039  Valor-E_26_11-Exercito-macOS-Intel.zip
-289fdacd05ca427e5a729319e97b19c12dfe35d6188cf1a1b017d63fa0e19d82  Valor-E_26_11-Exercito-macOS-Silicon.zip
-7926bf5d6fe00e549a776f82863ec85cac403022d7b53538490b42a9124b5c99  Valor-E_26_11-Exercito_amd64.deb
