@@ -11,20 +11,65 @@
   <meta property="og:description" content="Estratégia, capacidades, processos, riscos e indicadores em um ambiente integrado.">
   <meta property="og:image" content="img/logo-valor-e.png">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Ajustes de cabeçalho e logo — sobrescreve o CSS base se necessário */
+    .site-header {
+      padding: 0.65rem 0;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      line-height: 0;
+      flex-shrink: 0;
+    }
+    .logo-img {
+      height: 36px;
+      width: auto;
+      max-width: 160px;
+      object-fit: contain;
+      display: block;
+    }
+    @media (max-width: 640px) {
+      .logo-img {
+        height: 30px;
+        max-width: 130px;
+      }
+    }
+    /* Hero brand um pouco menor também */
+    .hero-brand img {
+      height: 56px;
+      width: auto;
+      max-width: 220px;
+      object-fit: contain;
+    }
+    @media (max-width: 640px) {
+      .hero-brand img {
+        height: 44px;
+        max-width: 180px;
+      }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="#inicio" aria-label="Valor-E">
-        <img src="img/logo-valor-e.png" alt="Valor-E — Gestão e Realização Estratégica" class="logo-img">
+        <img src="img/logo-valor-e.png" alt="Valor-E — Gestão e Realização Estratégica" class="logo-img" width="160" height="36">
       </a>
       <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav" id="menuBtn">☰</button>
       <nav class="nav" id="nav">
         <a href="#funcionalidades">Funcionalidades</a>
         <a href="#demonstracao">Demonstração</a>
         <a href="#seguranca">Segurança</a>
-        <a class="btn-nav" href="#documentos">Acessar documentos</a>
+        <a href="#download">Download</a>
+        <a class="btn-nav" href="#documentos">Documentos</a>
       </nav>
     </div>
   </header>
@@ -43,7 +88,7 @@
           e com os dados cifrados no seu computador.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#documentos">Documentos</a>
+          <a class="btn btn-primary" href="#download">Baixar o aplicativo</a>
           <a class="btn btn-outline" href="#demonstracao">Assistir demonstração</a>
         </div>
       </div>
@@ -184,6 +229,53 @@
       </div>
     </section>
 
+    <section id="download">
+      <div class="container">
+        <h2 class="section-title">Download</h2>
+        <p class="section-sub">
+          Versão 26.11.4 · Release 11/2026 · Windows · macOS · Linux.<br>
+          Escolha o instalador da sua plataforma. O aplicativo é offline e os dados permanecem cifrados no seu computador.
+        </p>
+        <div class="grid-2">
+          <article class="card doc-card">
+            <span class="doc-num">Win</span>
+            <div>
+              <h3>Windows (x64)</h3>
+              <p>Instalador para Windows 10/11 (64 bits).</p>
+              <a class="btn btn-blue btn-sm" href="Valor-E_26_11.4-Instalador-win-x64.exe" download>Baixar instalador (.exe) ↓</a>
+            </div>
+          </article>
+          <article class="card doc-card">
+            <span class="doc-num">Linux</span>
+            <div>
+              <h3>Linux (amd64)</h3>
+              <p>Pacote Debian/Ubuntu e derivados (amd64).</p>
+              <a class="btn btn-blue btn-sm" href="Valor-E_26_11.4_amd64.deb" download>Baixar pacote (.deb) ↓</a>
+            </div>
+          </article>
+          <article class="card doc-card">
+            <span class="doc-num">macOS</span>
+            <div>
+              <h3>macOS (Intel)</h3>
+              <p>Aplicativo para Mac com processador Intel.</p>
+              <a class="btn btn-blue btn-sm" href="Valor-E_26_11.4-macOS-Intel.zip" download>Baixar (.zip) ↓</a>
+            </div>
+          </article>
+          <article class="card doc-card">
+            <span class="doc-num">macOS</span>
+            <div>
+              <h3>macOS (Apple Silicon)</h3>
+              <p>Aplicativo para Mac com chip M1/M2/M3/M4.</p>
+              <a class="btn btn-blue btn-sm" href="Valor-E_26_11.4-macOS-Silicon.zip" download>Baixar (.zip) ↓</a>
+            </div>
+          </article>
+        </div>
+        <p style="margin-top:1.25rem;font-size:0.88rem;color:var(--cinza);">
+          Consulte o <a href="#documentos">Guia de Instalação</a> para instruções detalhadas por plataforma.
+        </p>
+      </div>
+    </section>
+
     <section id="documentos">
       <div class="container">
         <h2 class="section-title">Documentos</h2>
@@ -225,7 +317,10 @@
       <div class="container">
         <h2>Valor-E — sob o seu controle</h2>
         <p>Offline, cifrado, auditável. Da estratégia à operação no seu computador.</p>
-        <a class="btn btn-primary" href="#documentos">Ver documentos</a>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn btn-primary" href="#download">Baixar o aplicativo</a>
+          <a class="btn btn-outline" href="#documentos">Ver documentos</a>
+        </div>
       </div>
     </section>
   </main>
